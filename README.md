@@ -1,32 +1,32 @@
-# 📋 Akıllı Görev Yönetim ve Önceliklendirme Sistemi
+#  Akıllı Görev Yönetim ve Önceliklendirme Sistemi
 
 Görevlerini öncelik puanına göre otomatik sıralayan, sana **"şu an ne yapmalısın?"** önerisi sunan bir komut satırı uygulaması.
 
 ---
 
-## 🚀 Özellikler
+##  Özellikler
 
-- ✅ Görev ekleme (başlık, süre, zorluk, aciliyet)
-- 📊 Otomatik öncelik puanı hesaplama
-- 🔢 Görevleri puana göre sıralama
-- 💡 "Şu an yapman gereken" önerisi
-- ✔️ Görev tamamlama
+-  Görev ekleme (başlık, süre, zorluk, aciliyet)
+-  Otomatik öncelik puanı hesaplama
+-  Görevleri puana göre sıralama
+-  "Şu an yapman gereken" önerisi
+-  Görev tamamlama
 
 ---
 
-## 🧮 Puan Formülü
+##  Puan Formülü
 
 puan = (aciliyet × 2 + zorluk) / süre
 
 ---
 
-## 💻 Çalıştırma
+##  Çalıştırma
 
 python gorev_yoneticisi.py
 
 ---
 
-## 🛠️ Kullanılan Kavramlar
+##  Kullanılan Kavramlar
 
 - Nesne Yönelimli Programlama (class, __init__, self)
 - Liste yönetimi (append, sorted, lambda)
@@ -35,6 +35,6 @@ python gorev_yoneticisi.py
 
 ---
 
-## 👩‍💻 Geliştirici
+##  Geliştirici
 
 Bu proje Python öğrenme sürecinde geliştirilmiştir.
